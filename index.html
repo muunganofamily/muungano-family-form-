@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" class=""><head><script>window.livecodes = window.livecodes || {};</script><title>Blank Project</title><meta name="title" content="Blank Project"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="./style.css"><script src="https://cdn.jsdelivr.net/npm/es-module-shims@1.10.0/dist/es-module-shims.js" async=""></script><script type="importmap">{
+  "imports": {}
+}</script></head><body>
+
+
+<meta charset="UTF-8">
+<title>MUUNGANO FAMILY</title>
+
+<style>
+body{
+  margin:0;
+    font-family:Arial, sans-serif;
+      background:linear-gradient(to right,#f8bbd0,#bbdefb);
+      }
+      header{
+        background:#1976d2;
+          color:white;
+            padding:25px;
+              text-align:center;
+                font-size:26px;
+                  font-weight:bold;
+                  }
+                  .container{
+                    background:white;
+                      max-width:700px;
+                        margin:30px auto;
+                          padding:30px;
+                            border-radius:12px;
+                              box-shadow:0 0 20px rgba(0,0,0,0.2);
+                              }
+                              label{
+                                font-weight:bold;
+                                  color:#1976d2;
+                                  }
+                                  input, select, textarea{
+                                    width:100%;
+                                      padding:12px;
+                                        margin:8px 0 20px;
+                                          border-radius:6px;
+                                            border:1px solid #ccc;
+                                            }
+                                            button{
+                                              background:#e91e63;
+                                                color:white;
+                                                  padding:14px;
+                                                    width:100%;
+                                                      font-size:18px;
+                                                        border:none;
+                                                          border-radius:8px;
+                                                            cursor:pointer;
+                                                            }
+                                                            button:hover{
+                                                              background:#c2185b;
+                                                              }
+                                                              .donate{
+                                                                background:#e3f2fd;
+                                                                  padding:15px;
+                                                                    text-align:center;
+                                                                      border-radius:8px;
+                                                                        margin-top:20px;
+                                                                        }
+                                                                        footer{
+                                                                          background:#1976d2;
+                                                                            color:white;
+                                                                              text-align:center;
+                                                                                padding:15px;
+                                                                                  margin-top:40px;
+                                                                                  }
+                                                                                  </style>
+                                                                                  
+
+                                                                                  
+
+                                                                                  <header>
+                                                                                    MUUNGANO FAMILY COMMUNITY FORM
+                                                                                    </header>
+
+                                                                                    <div class="container">
+
+                                                                                    <form id="muunganoForm">
+
+                                                                                    <label>Full Name</label>
+                                                                                    <input type="text" id="fullname" required="">
+
+                                                                                    <label>Location</label>
+                                                                                    <input type="text" id="location" required="">
+
+                                                                                    <label>Nationality</label>
+                                                                                    <input type="text" id="nationality" required="">
+
+                                                                                    <label>WhatsApp / Phone Number</label>
+                                                                                    <input type="tel" id="phone" required="">
+
+                                                                                    <label>Email Address</label>
+                                                                                    <input type="email" id="email">
+
+                                                                                    <label>Register As</label>
+                                                                                    <select id="register" required="">
+                                                                                      <option value="">-- Select --</option>
+                                                                                        <option>Member</option>
+                                                                                          <option>Beneficiary</option>
+                                                                                            <option>Donator</option>
+                                                                                            </select>
+
+                                                                                            <label>Message</label>
+                                                                                            <textarea id="message" rows="4"></textarea>
+
+                                                                                            <button type="submit">SUBMIT FORM</button>
+
+                                                                                            </form>
+
+                                                                                            <div class="donate">
+                                                                                              <h3>❤️ SUPPORT MUUNGANO FAMILY</h3>
+                                                                                                <p><strong>MPESA PAYBILL / NUMBER:</strong> 07XXXXXXXX</p>
+                                                                                                  <p>
+                                                                                                      <a href="https://wa.me/2547XXXXXXXX" target="_blank">
+                                                                                                            Contact Admin on WhatsApp
+                                                                                                                </a>
+                                                                                                                  </p>
+                                                                                                                  </div>
+
+                                                                                                                  </div>
+
+                                                                                                                  <footer>
+                                                                                                                  © 2026 MUUNGANO FAMILY | Unity • Support • Development
+                                                                                                                  </footer>
+
+                                                                                                                  <script>
+                                                                                                                  document.getElementById("muunganoForm").addEventListener("submit", function(e){
+                                                                                                                    e.preventDefault();
+
+                                                                                                                      const data = {
+                                                                                                                          fullname: fullname.value,
+                                                                                                                              location: location.value,
+                                                                                                                                  nationality: nationality.value,
+                                                                                                                                      phone: phone.value,
+                                                                                                                                          email: email.value,
+                                                                                                                                              register: register.value,
+                                                                                                                                                  message: message.value
+                                                                                                                                                    };
+
+                                                                                                                                                      google.script.run.withSuccessHandler(function(res){
+                                                                                                                                                          alert("Form submitted successfully!");
+                                                                                                                                                              document.getElementById("muunganoForm").reset();
+                                                                                                                                                                }).submitForm(data);
+                                                                                                                                                                });
+                                                                                                                                                                </script>
+
+                                                                                                                                                                
+                                                                                                                                                                <script src="./script.js"></script></body></html>
